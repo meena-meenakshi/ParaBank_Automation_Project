@@ -20,8 +20,8 @@ public class TransferFundPage {
 	@FindBy(xpath = "//input[@id='amount']") private WebElement amountField;
 	@FindBy(xpath = "//select[@id='fromAccountId']")private WebElement fromAccountDropDown;
 	@FindBy(xpath = "//select[@id='toAccountId']")private WebElement toAccountDropDown;
-	@FindBy(xpath = "")private WebElement  ammountTransferSuccesfullyMsg;
-	
+	@FindBy(xpath = "//h1[contains(text(),'Transfer Complete!')]")private WebElement  ammountTransferSuccesfullyMsg;
+	@FindBy(xpath = "//input[@value='Transfer']")private WebElement transferAmountButton;
 	
 	public TransferFundPage  clickOnTransferFundsLink() {
 		WaitUtility.waitForElementTobeClickable(driver, transfurFundsLink);
@@ -46,7 +46,12 @@ public class TransferFundPage {
 		select.selectByValue(toAccount);
 		return this;
 	}
-
+	public TransferFundPage  clickOnTransferAmountButton() {
+		WaitUtility.waitForElementTobeClickable(driver, transferAmountButton);
+		transferAmountButton.click();
+		return this;
+	}
+	
 	public boolean verifyAmmountSuccesfullyTransfered() {
 		WaitUtility.waitForElement(driver, ammountTransferSuccesfullyMsg);
 		return ammountTransferSuccesfullyMsg.isDisplayed();

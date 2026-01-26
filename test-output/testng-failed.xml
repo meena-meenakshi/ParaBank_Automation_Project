@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="TestScript.AccountsOverviewTest">
+      <class name="TestScript.OpenNewAccountTest">
         <methods>
-          <include name="verifyAccountsOverviewPageofUser"/>
           <include name="driverOpen"/>
+          <include name="verifyUserAbleToOpenNewAccount"/>
           <include name="driverClose"/>
         </methods>
-      </class> <!-- TestScript.AccountsOverviewTest -->
+      </class> <!-- TestScript.OpenNewAccountTest -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

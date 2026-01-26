@@ -36,5 +36,14 @@ public class RegisterTest extends BaseTest {
 		Thread.sleep(30);
 		Assert.assertTrue(registerPage.isRegistrationSuccesfull(),"Registration should be succesfull");
 	}
+	
+	@Test
+	
+	public void verifyUserRegisterWithExistingUsername() {
+		
+	}
+	public void mandatoryFieldValidation() {
+		
+	}
 	}
 

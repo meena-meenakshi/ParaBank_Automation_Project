@@ -2,24 +2,31 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-01-21T17:17:54 IST" name="Default suite" finished-at="2026-01-21T17:18:10 IST" duration-ms="16244">
+  <suite started-at="2026-01-26T12:00:06 IST" name="Default suite" finished-at="2026-01-26T12:00:21 IST" duration-ms="14584">
     <groups>
     </groups>
-    <test started-at="2026-01-21T17:17:54 IST" name="Default test" finished-at="2026-01-21T17:18:10 IST" duration-ms="16244">
-      <class name="TestScript.RegisterTest">
-        <test-method is-config="true" signature="driverOpen()[pri:0, instance:TestScript.RegisterTest@7d0b7e3c]" started-at="2026-01-21T17:17:54 IST" name="driverOpen" finished-at="2026-01-21T17:18:02 IST" duration-ms="8527" status="PASS">
+    <test started-at="2026-01-26T12:00:06 IST" name="Default test" finished-at="2026-01-26T12:00:21 IST" duration-ms="14584">
+      <class name="TestScript.TransferFundTest">
+        <test-method is-config="true" signature="driverOpen()[pri:0, instance:TestScript.TransferFundTest@2eae8e6e]" started-at="2026-01-26T12:00:06 IST" name="driverOpen" finished-at="2026-01-26T12:00:13 IST" duration-ms="6507" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- driverOpen -->
-        <test-method signature="registerUserWithValidCredentials()[pri:0, instance:TestScript.RegisterTest@7d0b7e3c]" started-at="2026-01-21T17:18:02 IST" name="registerUserWithValidCredentials" finished-at="2026-01-21T17:18:09 IST" duration-ms="7080" status="PASS">
+        <test-method signature="verifyUserAbleToTransferFunds()[pri:0, instance:TestScript.TransferFundTest@2eae8e6e]" started-at="2026-01-26T12:00:13 IST" name="verifyUserAbleToTransferFunds" finished-at="2026-01-26T12:00:20 IST" duration-ms="7087" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- registerUserWithValidCredentials -->
-        <test-method is-config="true" signature="driverClose()[pri:0, instance:TestScript.RegisterTest@7d0b7e3c]" started-at="2026-01-21T17:18:09 IST" name="driverClose" finished-at="2026-01-21T17:18:10 IST" duration-ms="559" status="PASS">
+        </test-method> <!-- verifyUserAbleToTransferFunds -->
+        <test-method is-config="true" signature="driverClose(org.testng.ITestResult)[pri:0, instance:TestScript.TransferFundTest@2eae8e6e]" started-at="2026-01-26T12:00:20 IST" name="driverClose" finished-at="2026-01-26T12:00:21 IST" duration-ms="896" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyUserAbleToTransferFunds status=SUCCESS method=TransferFundTest.verifyUserAbleToTransferFunds()[pri:0, instance:TestScript.TransferFundTest@2eae8e6e] output={null}]]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- driverClose -->
-      </class> <!-- TestScript.RegisterTest -->
+      </class> <!-- TestScript.TransferFundTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
